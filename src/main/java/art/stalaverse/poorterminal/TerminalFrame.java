@@ -22,7 +22,7 @@ public class TerminalFrame extends JFrame {
   private final int OUTPUT_WIDTH;
   private final int OUTPUT_HEIGHT;
   public TerminalFrame() {
-    super("PoorTerminal - Made by Dimitris Christodoulou");
+    super("PoorTerminal - Made by Dimitrios Christodoulou");
     INPUT_WIDTH=40;
     OUTPUT_WIDTH=100;
     OUTPUT_HEIGHT=30;
